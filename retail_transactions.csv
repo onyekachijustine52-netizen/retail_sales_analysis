@@ -1,0 +1,424 @@
+transaction_id,order_date,branch,sales_channel,product_category,product,quantity,unit_price_ngn,discount_rate,customer_type,payment_method,sales_amount_ngn
+TXN0001,2025-01-16,Enugu,In-store,Beverages,Fruit Juice,6,872.33,0.0,Returning,Card,5233.98
+TXN0002,2025-01-24,Umuahia,Phone,Household,Dishwashing Liquid,7,1552.23,0.05,Returning,Transfer,10322.33
+TXN0003,2025-01-17,Umuahia,In-store,Food,Pasta Pack,5,1745.86,0.0,Returning,Transfer,8729.3
+TXN0004,2025-03-06,Umuahia,Online,Personal Care,Bath Soap,7,729.95,0.1,New,USSD,4598.69
+TXN0005,2025-05-15,Enugu,Online,Food,Cooking Oil 1L,4,3246.23,0.0,Returning,Transfer,12984.92
+TXN0006,2025-03-26,Umuahia,In-store,Food,Pasta Pack,3,1871.13,0.0,New,Cash,5613.39
+TXN0007,2025-05-19,Enugu,Online,Personal Care,Body Lotion,8,2853.23,0.0,Returning,USSD,22825.84
+TXN0008,2025-01-26,Enugu,Online,Food,Rice 5kg,6,9725.74,0.05,Returning,Cash,55436.72
+TXN0009,2025-04-02,Umuahia,In-store,Food,Pasta Pack,3,1770.37,0.1,New,Transfer,4780.0
+TXN0010,2025-04-13,Umuahia,In-store,Personal Care,Toothpaste,4,1482.42,0.15,Returning,Card,5040.23
+TXN0011,2025-06-27,Owerri,In-store,Household,Laundry Detergent,5,2361.16,0.0,Returning,Cash,11805.8
+TXN0012,2025-02-20,Umuahia,In-store,Beverages,Fruit Juice,1,854.24,0.15,Returning,Card,726.1
+TXN0013,2025-02-28,Owerri,In-store,Household,Tissue Pack,4,1117.59,0.0,New,USSD,4470.36
+TXN0014,2025-01-30,,Online,Personal Care,Body Lotion,4,2801.22,0.1,Returning,Cash,10084.39
+TXN0015,2025-04-20,,In-store,Beverages,Bottled Water,2,349.02,0.0,New,Transfer,698.04
+TXN0016,2025-05-07,Enugu,Online,Household,Tissue Pack,8,1085.44,0.0,Returning,USSD,8683.52
+TXN0017,2025-03-22,Enugu,In-store,Household,Tissue Pack,6,1063.42,0.0,New,Card,6380.52
+TXN0018,2025-02-01,Owerri,Online,Food,Pasta Pack,5,1708.9,0.05,Returning,USSD,8117.28
+TXN0019,2025-04-24,Owerri,In-store,Food,Cooking Oil 1L,2,3173.19,0.05,New,Cash,6029.06
+TXN0020,2025-01-27,Owerri,In-store,Food,Rice 5kg,3,9986.55,0.05,Returning,Card,28461.67
+TXN0021,2025-02-23,Owerri,Phone,Household,Tissue Pack,4,1124.45,0.0,Returning,Transfer,4497.8
+TXN0022,2025-03-30,Umuahia,In-store,Household,Laundry Detergent,1,2644.76,0.0,Returning,USSD,2644.76
+TXN0023,2025-06-03,Umuahia,In-store,Household,Laundry Detergent,8,2365.11,0.0,Returning,Cash,18920.88
+TXN0024,2025-04-11,Umuahia,In-store,Household,Tissue Pack,2,1035.52,0.0,Returning,Card,2071.04
+TXN0025,2025-04-22,Enugu,In-store,Personal Care,Body Lotion,8,2896.31,0.1,New,Cash,20853.43
+TXN0026,2025-05-31,Enugu,Phone,Personal Care,Toothpaste,3,1544.02,0.0,New,Transfer,4632.06
+TXN0027,2025-02-02,Owerri,In-store,Personal Care,Toothpaste,8,1465.62,0.0,Returning,USSD,11724.96
+TXN0028,2025-05-16,Owerri,In-store,Household,Laundry Detergent,8,2413.44,0.0,New,USSD,19307.52
+TXN0029,2025-06-10,Owerri,Online,Beverages,Fruit Juice,3,882.91,0.05,New,Cash,2516.29
+TXN0030,2025-01-23,Enugu,In-store,Household,Dishwashing Liquid,2,1696.53,0.0,Returning,Cash,3393.06
+TXN0031,2025-06-30,Enugu,Phone,Personal Care,Body Lotion,1,2712.32,0.0,Returning,Transfer,2712.32
+TXN0032,2025-02-11,Owerri,In-store,Beverages,Fruit Juice,1,852.69,0.0,Returning,Card,852.69
+TXN0033,2025-06-06,Enugu,Online,Household,Dishwashing Liquid,7,1550.82,0.05,Returning,USSD,10312.95
+TXN0034,2025-06-17,Enugu,In-store,Beverages,Bottled Water,1,344.07,0.05,Returning,Transfer,326.87
+TXN0035,2025-04-01,Owerri,In-store,Food,Pasta Pack,5,1756.16,0.0,Returning,USSD,8780.8
+TXN0036,2025-03-17,Owerri,Phone,Beverages,Fruit Juice,2,924.89,0.1,Returning,Card,1664.8
+TXN0037,2025-05-01,Owerri,Online,Food,Cooking Oil 1L,6,3235.35,0.1,Returning,Transfer,17470.89
+TXN0038,not-a-date,Owerri,In-store,Beverages,Bottled Water,5,343.51,0.1,Returning,Transfer,1545.8
+TXN0039,2025-02-18,Owerri,Online,Household,Dishwashing Liquid,3,1719.24,0.0,Returning,USSD,5157.72
+TXN0040,2025-04-18,Owerri,In-store,Beverages,Fruit Juice,1,860.16,0.0,New,USSD,860.16
+TXN0041,2025-04-15,Owerri,In-store,Household,Dishwashing Liquid,5,1578.94,0.0,New,Card,7894.7
+TXN0042,2025-01-10,Umuahia,In-store,Beverages,Malt Drink,2,1219.8,0.1,New,Card,2195.64
+TXN0043,2025-04-08,Owerri,In-store,Household,Tissue Pack,6,1072.22,1.25,New,Cash,5468.32
+TXN0044,2025-03-17,Owerri,In-store,Beverages,Bottled Water,5,340.65,0.15,New,Transfer,1447.76
+TXN0045,2025-05-05,Owerri,Online,Beverages,Fruit Juice,1,864.28,0.0,Returning,Cash,864.28
+TXN0046,2025-05-22,Umuahia,In-store,Household,Laundry Detergent,7,2404.41,0.05,Returning,USSD,15989.33
+TXN0047,2025-05-22,Umuahia,Online,Food,Cooking Oil 1L,8,2912.53,0.15,New,Cash,19805.2
+TXN0048,2025-03-17,Umuahia,In-store,Beverages,Bottled Water,4,371.16,0.0,New,Transfer,1484.64
+TXN0049,2025-05-24,Enugu,Phone,Food,Cooking Oil 1L,2,3162.54,0.1,Returning,USSD,5692.57
+TXN0050,2025-06-03,Owerri,In-store,Food,Cooking Oil 1L,5,3249.17,0.15,Returning,USSD,13808.97
+TXN0051,2025-04-19,Enugu,Online,Beverages,Malt Drink,2,1150.51,0.1,New,USSD,2070.92
+TXN0052,2025-05-12,Umuahia,In-store,Personal Care,Toothpaste,1,1538.37,0.05,Returning,USSD,1461.45
+TXN0053,2025-06-30,Enugu,Phone,Beverages,Fruit Juice,4,868.97,0.05,New,Card,3302.09
+TXN0054,2025-04-22,Owerri,In-store,Personal Care,Bath Soap,1,684.02,0.05,Returning,Card,649.82
+TXN0055,2025-04-04,Umuahia,In-store,Personal Care,Toothpaste,6,1521.73,0.1,Returning,USSD,8217.34
+TXN0056,2025-01-16,Enugu,Online,Beverages,Fruit Juice,1,860.96,0.1,Returning,Transfer,774.86
+TXN0057,2025-04-25,Owerri,In-store,Personal Care,Toothpaste,6,1512.31,0.15,New,Transfer,7712.78
+TXN0058,2025-06-19,Enugu,Online,Beverages,Fruit Juice,2,818.51,0.0,Returning,Transfer,1637.02
+TXN0059,2025-01-26,Umuahia,Phone,Household,Dishwashing Liquid,3,1647.29,0.1,Returning,USSD,4447.68
+TXN0060,2025-06-03,Owerri,In-store,Household,Tissue Pack,1,1092.1,0.0,Returning,Cash,1092.1
+TXN0061,2025-03-20,Owerri,In-store,Personal Care,Bath Soap,1,660.74,0.0,Returning,Cash,660.74
+TXN0062,2025-05-22,Umuahia,Online,Food,Cooking Oil 1L,8,3041.77,0.1,New,USSD,21900.74
+TXN0063,2025-04-23,Owerri,Online,Household,Dishwashing Liquid,1,1607.74,0.0,New,Cash,1607.74
+TXN0064,2025-05-21,Owerri,Online,Beverages,Bottled Water,2,360.05,0.15,New,USSD,612.08
+TXN0065,2025-06-27,Enugu,In-store,Beverages,Malt Drink,2,1116.29,0.0,Returning,Cash,2232.58
+TXN0066,2025-06-17,Enugu,Online,Beverages,Fruit Juice,7,855.88,0.15,New,Card,5092.49
+TXN0067,2025-04-08,Enugu,Online,Food,Rice 5kg,1,9467.39,0.0,Returning,Transfer,9467.39
+TXN0068,2025-02-04,Owerri,Phone,Unknown,Fruit Juice,6,839.35,0.0,Returning,Card,5036.1
+TXN0069,2025-02-09,Enugu,Online,Personal Care,Bath Soap,1,711.63,0.05,New,Transfer,676.05
+TXN0070,2025-06-27,Umuahia,Online,Beverages,Fruit Juice,2,830.54,0.0,Returning,USSD,1661.08
+TXN0071,2025-03-17,Umuahia,Online,Food,Rice 5kg,2,9386.02,0.15,Returning,Transfer,15956.23
+TXN0072,2025-04-03,Enugu,In-store,Household,Laundry Detergent,2,2429.3,0.0,New,Transfer,4858.6
+TXN0073,2025-05-23,Umuahia,Online,Household,Laundry Detergent,1,2328.96,0.0,Returning,Cash,2328.96
+TXN0074,2025-04-17,Enugu,In-store,Food,Pasta Pack,2,1729.6,0.15,Returning,Cash,2940.32
+TXN0075,2025-04-17,Enugu,Online,Beverages,Malt Drink,1,1214.6,0.05,Returning,Card,1153.87
+TXN0076,2025-04-10,Umuahia,In-store,Food,Rice 5kg,7,9120.31,0.0,Returning,Card,63842.17
+TXN0077,2025-06-03,Umuahia,In-store,Household,Dishwashing Liquid,5,1632.52,0.15,Returning,Cash,6938.21
+TXN0078,2025-03-31,Owerri,Online,Food,Cooking Oil 1L,7,3268.6,0.0,New,Cash,22880.2
+TXN0079,2025-05-13,Owerri,Online,Beverages,Malt Drink,5,1187.04,0.0,New,Transfer,5935.2
+TXN0080,2025-03-09,Owerri,In-store,Household,Dishwashing Liquid,7,1650.13,0.0,New,Card,11550.91
+TXN0081,2025-03-18,Owerri,Online,Personal Care,Body Lotion,1,2842.62,0.15,Returning,USSD,2416.23
+TXN0082,2025-01-02,Enugu,In-store,Food,Pasta Pack,6,1849.82,0.0,New,Card,11098.92
+TXN0083,2025-02-06,Enugu,Phone,Food,Pasta Pack,8,1738.88,0.15,New,Card,11824.38
+TXN0084,2025-01-15,Owerri,In-store,Food,Pasta Pack,4,1808.28,0.0,New,Transfer,7233.12
+TXN0085,2025-04-25,Owerri,In-store,Food,Rice 5kg,2,9650.4,0.15,Returning,USSD,16405.68
+TXN0086,2025-01-16,Enugu,Online,Personal Care,Body Lotion,4,2634.73,0.0,Returning,USSD,10538.92
+TXN0087,2025-05-12,Umuahia,In-store,Food,Pasta Pack,7,1812.81,0.1,New,USSD,11420.7
+TXN0088,2025-05-20,Umuahia,Phone,Household,Laundry Detergent,4,2570.95,0.05,Returning,Card,9769.61
+TXN0089,2025-01-04,Umuahia,Phone,Beverages,Fruit Juice,4,823.56,0.0,Returning,Transfer,3294.24
+TXN0090,2025-02-04,Umuahia,In-store,Beverages,Malt Drink,3,1193.29,0.0,New,USSD,3579.87
+TXN0091,2025-01-31,Enugu,Online,Beverages,Bottled Water,5,353.21,0.0,Returning,USSD,1766.05
+TXN0092,2025-05-18,Umuahia,Phone,Personal Care,Body Lotion,4,2835.62,0.15,Returning,Card,9641.11
+TXN0093,2025-05-27,Umuahia,In-store,Food,Pasta Pack,1,1925.83,0.0,Returning,Transfer,1925.83
+TXN0094,2025-02-22,Enugu,In-store,Household,Laundry Detergent,8,2552.99,0.0,New,Card,20423.92
+TXN0095,2025-06-08,,In-store,Food,Rice 5kg,5,9326.9,0.1,Returning,Cash,41971.05
+TXN0096,2025-01-16,Umuahia,Phone,Food,Rice 5kg,7,9291.33,0.05,Returning,USSD,61787.34
+TXN0097,2025-03-08,Owerri,Online,Beverages,Malt Drink,1,1222.6,0.0,Returning,Card,1222.6
+TXN0098,2025-05-14,Umuahia,In-store,Household,Laundry Detergent,7,2459.96,0.1,Returning,Cash,15497.75
+TXN0099,2025-02-17,Enugu,In-store,Beverages,Fruit Juice,4,858.0,0.0,Returning,Card,3432.0
+TXN0100,2025-02-13,Umuahia,Online,Household,Tissue Pack,6,1007.11,0.0,New,Transfer,6042.66
+TXN0101,2025-04-10,Enugu,In-store,Personal Care,Toothpaste,4,1484.97,0.0,New,Card,5939.88
+TXN0102,2025-05-27,Umuahia,In-store,Food,Cooking Oil 1L,6,3429.9,0.0,New,Transfer,20579.4
+TXN0103,2025-05-13,Umuahia,In-store,Beverages,Bottled Water,2,334.43,0.15,Returning,Cash,568.53
+TXN0104,2025-03-08,Umuahia,In-store,Food,Cooking Oil 1L,2,3076.38,0.0,Returning,Cash,6152.76
+TXN0105,2025-06-10,Enugu,Online,Household,Tissue Pack,8,1087.53,0.0,Returning,USSD,8700.24
+TXN0106,2025-02-12,Enugu,In-store,Food,Cooking Oil 1L,8,3019.05,0.0,Returning,USSD,24152.4
+TXN0107,2025-06-04,Owerri,In-store,Beverages,Bottled Water,5,341.26,0.05,New,Transfer,1620.98
+TXN0108,2025-04-12,Umuahia,In-store,Household,Laundry Detergent,3,2432.57,0.0,Returning,USSD,7297.71
+TXN0109,2025-03-27,Owerri,In-store,Household,Dishwashing Liquid,5,1575.62,0.1,New,Transfer,7090.29
+TXN0110,2025-04-03,Owerri,Phone,Personal Care,Bath Soap,8,693.98,0.1,New,Cash,4996.66
+TXN0111,2025-06-28,Umuahia,In-store,Food,Rice 5kg,1,9179.59,0.0,New,Cash,9179.59
+TXN0112,2025-03-11,Enugu,In-store,Beverages,Fruit Juice,1,881.21,0.05,New,Card,837.15
+TXN0113,2025-02-22,Owerri,Online,Food,Cooking Oil 1L,2,3198.47,0.0,New,Cash,6396.94
+TXN0114,2025-03-02,Umuahia,Online,Personal Care,Bath Soap,4,716.8,0.0,New,USSD,2867.2
+TXN0115,2025-06-06,Enugu,In-store,Beverages,Malt Drink,5,1137.14,0.0,New,Cash,5685.7
+TXN0116,2025-03-25,Owerri,In-store,Household,Tissue Pack,1,1117.24,0.0,New,Cash,1117.24
+TXN0117,2025-05-28,Owerri,In-store,Beverages,Fruit Juice,1,873.14,0.0,Returning,Transfer,873.14
+TXN0118,2025-04-17,Umuahia,Online,Beverages,Malt Drink,5,1121.89,0.0,Returning,Cash,5609.45
+TXN0119,2025-02-22,Owerri,Phone,Unknown,Rice 5kg,8,9203.03,0.1,Returning,USSD,66261.82
+TXN0120,2025-03-07,Owerri,Online,Personal Care,Body Lotion,8,2709.76,0.0,Returning,Transfer,21678.08
+TXN0121,2025-05-30,Owerri,In-store,Food,Rice 5kg,5,9746.05,0.0,New,Transfer,48730.25
+TXN0122,2025-05-12,Owerri,In-store,Beverages,Fruit Juice,2,900.03,0.05,Returning,Card,1710.06
+TXN0123,2025-05-02,Enugu,In-store,Beverages,Bottled Water,2,352.48,0.0,Returning,Cash,704.96
+TXN0124,2025-01-04,Umuahia,In-store,Household,Laundry Detergent,1,2551.0,0.15,Returning,Card,2168.35
+TXN0125,2025-02-03,Owerri,In-store,Beverages,Fruit Juice,4,817.8,0.05,Returning,Cash,3107.64
+TXN0126,2025-06-01,Owerri,In-store,Unknown,Cooking Oil 1L,6,3186.26,0.15,Returning,Card,16249.93
+TXN0127,2025-04-06,Umuahia,Online,Household,Laundry Detergent,5,2308.97,0.05,Returning,USSD,10967.61
+TXN0128,2025-06-27,Enugu,In-store,Personal Care,Bath Soap,7,692.18,0.1,Returning,Card,4360.73
+TXN0129,2025-05-20,Enugu,In-store,Food,Cooking Oil 1L,4,3129.66,0.0,Returning,Transfer,12518.64
+TXN0130,2025-02-02,Enugu,Phone,Beverages,Bottled Water,8,367.61,0.0,New,USSD,2940.88
+TXN0131,2025-04-27,Umuahia,In-store,Food,Cooking Oil 1L,8,3203.26,0.1,Returning,Card,23063.47
+TXN0132,2025-04-14,Enugu,Online,Personal Care,Toothpaste,7,1440.79,0.15,Returning,USSD,8572.7
+TXN0133,2025-03-24,Owerri,Phone,Personal Care,Bath Soap,1,745.02,0.0,New,USSD,745.02
+TXN0134,2025-03-13,Umuahia,In-store,Personal Care,Body Lotion,8,2835.82,0.05,Returning,Card,21552.23
+TXN0135,2025-01-13,Owerri,In-store,Beverages,Bottled Water,5,344.0,0.15,Returning,USSD,1462.0
+TXN0136,2025-05-04,Owerri,In-store,Beverages,Malt Drink,2,1118.65,0.0,New,USSD,2237.3
+TXN0137,2025-03-28,Owerri,In-store,Food,Pasta Pack,5,1756.31,0.15,Returning,Cash,7464.32
+TXN0138,2025-01-09,Owerri,Online,Food,Cooking Oil 1L,3,3087.12,0.0,Returning,USSD,9261.36
+TXN0139,2025-02-26,Enugu,Online,Household,Laundry Detergent,2,2381.44,0.0,Returning,Cash,4762.88
+TXN0140,2025-06-22,Umuahia,In-store,Household,Tissue Pack,8,1057.91,0.0,Returning,Cash,8463.28
+TXN0141,2025-03-14,Umuahia,In-store,Food,Rice 5kg,7,9223.02,0.15,New,Transfer,54876.97
+TXN0142,2025-04-16,Enugu,In-store,Beverages,Malt Drink,7,1163.78,0.0,Returning,Transfer,8146.46
+TXN0143,2025-04-20,Enugu,In-store,Beverages,Fruit Juice,1,897.25,0.1,Returning,Card,807.52
+TXN0144,2025-06-03,Umuahia,In-store,Beverages,Bottled Water,3,340.79,0.0,New,Transfer,1022.37
+TXN0145,2025-04-07,Umuahia,In-store,Household,Dishwashing Liquid,2,1680.43,0.15,New,Transfer,2856.73
+TXN0146,2025-06-10,Owerri,In-store,Beverages,Malt Drink,8,1176.0,0.0,Returning,Card,9408.0
+TXN0147,2025-03-07,Owerri,Phone,Food,Cooking Oil 1L,7,3208.48,0.0,Returning,USSD,22459.36
+TXN0148,2025-04-11,Owerri,In-store,Household,Laundry Detergent,2,2303.33,0.0,New,Transfer,4606.66
+TXN0149,2025-01-13,Umuahia,In-store,Beverages,Fruit Juice,1,864.6,0.0,Returning,Card,864.6
+TXN0150,2025-05-29,Umuahia,In-store,Beverages,Fruit Juice,8,741.46,0.0,Returning,Transfer,5931.68
+TXN0151,2025-01-11,Enugu,Online,Personal Care,Toothpaste,5,1571.95,0.0,Returning,Card,7859.75
+TXN0152,2025-06-17,Owerri,In-store,Household,Dishwashing Liquid,2,1543.87,0.0,Returning,Card,3087.74
+TXN0153,2025-05-25,Owerri,In-store,Food,Rice 5kg,8,9807.35,0.0,Returning,Transfer,78458.8
+TXN0154,2025-02-27,Enugu,Online,Food,Rice 5kg,8,9153.67,0.05,Returning,Transfer,69567.89
+TXN0155,2025-04-11,Owerri,Online,Beverages,Bottled Water,5,331.25,0.15,Returning,Card,1407.81
+TXN0156,2025-06-11,Enugu,In-store,Beverages,Fruit Juice,4,841.0,0.0,Returning,Card,3364.0
+TXN0157,2025-06-11,Umuahia,Online,Personal Care,Toothpaste,6,1494.24,0.1,Returning,Card,8068.9
+TXN0158,2025-04-28,Enugu,In-store,Household,Laundry Detergent,4,2338.74,0.0,New,Transfer,9354.96
+TXN0159,2025-05-13,Umuahia,In-store,Household,Laundry Detergent,3,2368.51,0.1,New,USSD,6394.98
+TXN0160,2025-06-05,Enugu,In-store,Beverages,Malt Drink,7,1156.11,0.15,New,Card,6878.85
+TXN0161,2025-06-15,Enugu,In-store,Household,Laundry Detergent,3,2428.55,0.0,Returning,Card,7285.65
+TXN0162,2025-04-21,Owerri,In-store,Personal Care,Body Lotion,8,2803.53,0.05,Returning,Card,21306.83
+TXN0163,2025-04-08,Umuahia,Online,Personal Care,Toothpaste,4,1525.47,0.1,Returning,Transfer,5491.69
+TXN0164,2025-06-04,Enugu,In-store,Food,Rice 5kg,8,9182.53,0.15,Returning,Card,62441.2
+TXN0165,2025-06-22,Enugu,Online,Household,Tissue Pack,7,1079.3,0.0,Returning,Cash,7555.1
+TXN0166,2025-05-19,Umuahia,In-store,Personal Care,Body Lotion,7,3039.62,0.0,Returning,Transfer,21277.34
+TXN0167,2025-03-07,Umuahia,In-store,Personal Care,Bath Soap,3,710.9,0.0,Returning,Transfer,2132.7
+TXN0168,2025-01-02,Umuahia,Online,Household,Tissue Pack,2,1058.73,0.0,New,USSD,2117.46
+TXN0169,2025-03-23,Enugu,In-store,Personal Care,Body Lotion,5,2777.53,0.0,New,Cash,13887.65
+TXN0170,2025-06-18,Umuahia,In-store,Food,Cooking Oil 1L,5,3360.75,0.15,Returning,Cash,14283.19
+TXN0171,2025-03-23,Owerri,Online,Beverages,Malt Drink,4,1182.85,0.15,New,Cash,4021.69
+TXN0172,2025-04-01,Enugu,Phone,Food,Cooking Oil 1L,5,3289.03,0.0,Returning,Card,16445.15
+TXN0173,2025-01-22,Enugu,In-store,Beverages,Bottled Water,1,356.06,0.0,Returning,Cash,356.06
+TXN0174,2025-05-02,Owerri,Online,Food,Rice 5kg,1,9135.14,0.0,Returning,USSD,9135.14
+TXN0175,2025-05-10,Enugu,In-store,Household,Tissue Pack,4,1157.26,0.0,Returning,Transfer,4629.04
+TXN0176,2025-01-18,Owerri,In-store,Beverages,Bottled Water,8,345.57,0.15,New,Card,2349.88
+TXN0177,2025-01-18,Owerri,Online,Beverages,Malt Drink,1,1190.1,0.0,Returning,Transfer,1190.1
+TXN0178,2025-06-05,Umuahia,Online,Beverages,Malt Drink,2,1162.44,0.0,New,Card,2324.88
+TXN0179,2025-03-01,Enugu,In-store,Food,Cooking Oil 1L,5,3206.91,0.1,Returning,Card,14431.1
+TXN0180,2025-02-09,Umuahia,In-store,Food,Rice 5kg,3,9319.4,0.0,New,USSD,27958.2
+TXN0181,2025-01-12,Umuahia,Phone,Food,Rice 5kg,2,9842.54,0.0,New,USSD,19685.08
+TXN0182,2025-03-13,Enugu,Online,Personal Care,Bath Soap,4,700.03,0.15,New,USSD,2380.1
+TXN0183,2025-02-15,Enugu,In-store,Personal Care,Bath Soap,4,693.76,0.05,Returning,Transfer,2636.29
+TXN0184,2025-01-05,Enugu,In-store,Household,Tissue Pack,6,1086.0,0.0,New,Card,6516.0
+TXN0185,2025-03-05,Umuahia,In-store,Food,Cooking Oil 1L,3,3020.78,0.1,New,Cash,8156.11
+TXN0186,2025-04-13,Enugu,In-store,Personal Care,Bath Soap,3,680.39,0.0,New,Cash,2041.17
+TXN0187,not-a-date,Enugu,In-store,Personal Care,Body Lotion,7,2860.07,0.05,Returning,USSD,19019.47
+TXN0188,2025-02-08,Umuahia,Online,Household,Tissue Pack,1,1175.48,0.0,New,Cash,1175.48
+TXN0189,2025-04-05,Owerri,In-store,Household,Laundry Detergent,4,2359.16,0.0,Returning,Cash,9436.64
+TXN0190,2025-01-11,Umuahia,In-store,Food,Cooking Oil 1L,3,3455.54,0.0,New,Transfer,10366.62
+TXN0191,2025-05-17,Owerri,In-store,Household,Dishwashing Liquid,1,1451.5,0.15,Returning,Transfer,1233.77
+TXN0192,2025-05-17,Enugu,Phone,Beverages,Malt Drink,7,1254.2,0.15,New,Card,7462.49
+TXN0193,2025-01-16,Umuahia,Online,Beverages,Bottled Water,1,342.94,0.0,New,USSD,342.94
+TXN0194,2025-03-31,Enugu,In-store,Household,Laundry Detergent,4,2208.08,0.05,Returning,Transfer,8390.7
+TXN0195,2025-06-27,Owerri,Online,Food,Rice 5kg,6,9705.55,0.0,Returning,Card,58233.3
+TXN0196,2025-03-20,Umuahia,Phone,Food,Pasta Pack,4,1804.28,0.0,Returning,USSD,7217.12
+TXN0197,2025-03-11,Umuahia,Online,Household,Laundry Detergent,3,2527.41,0.0,Returning,Transfer,7582.23
+TXN0198,2025-03-10,Owerri,Online,Food,Pasta Pack,3,1909.6,0.0,Returning,Cash,5728.8
+TXN0199,2025-04-07,Owerri,Online,Household,Laundry Detergent,7,2395.84,0.05,Returning,Cash,15932.34
+TXN0200,2025-01-10,Enugu,Phone,Personal Care,Bath Soap,6,735.51,0.15,Returning,Transfer,3751.1
+TXN0201,2025-06-15,Umuahia,In-store,Household,Laundry Detergent,5,2536.09,0.0,Returning,Cash,12680.45
+TXN0202,2025-03-26,Umuahia,In-store,Household,Laundry Detergent,4,2405.08,0.0,Returning,USSD,9620.32
+TXN0203,2025-05-02,Owerri,Online,Household,Tissue Pack,7,1106.53,0.05,Returning,Cash,7358.42
+TXN0204,2025-06-24,Enugu,In-store,Personal Care,Bath Soap,8,683.8,0.0,Returning,Cash,5470.4
+TXN0205,2025-04-02,Umuahia,In-store,Personal Care,Toothpaste,1,1532.25,0.0,Returning,Card,1532.25
+TXN0206,2025-03-08,,Online,Personal Care,Body Lotion,4,2765.94,0.15,Returning,Cash,9404.2
+TXN0207,2025-01-12,Owerri,In-store,Beverages,Malt Drink,6,1277.12,0.0,Returning,Transfer,7662.72
+TXN0208,2025-05-01,Enugu,In-store,Personal Care,Toothpaste,2,1498.83,0.05,Returning,Card,2847.78
+TXN0209,2025-04-14,Owerri,In-store,Household,Tissue Pack,8,1095.23,0.0,New,Card,8761.84
+TXN0210,2025-05-27,Owerri,Online,Household,Laundry Detergent,4,2556.2,0.0,Returning,Cash,10224.8
+TXN0211,not-a-date,Owerri,In-store,Household,Tissue Pack,3,1116.47,0.0,Returning,Transfer,3349.41
+TXN0212,2025-05-08,Umuahia,In-store,Household,Tissue Pack,1,1135.26,0.0,Returning,USSD,1135.26
+TXN0213,2025-01-01,Enugu,In-store,Household,Dishwashing Liquid,0,1640.42,0.0,Returning,Cash,13123.36
+TXN0214,2025-03-13,Enugu,Phone,Household,Dishwashing Liquid,5,1578.84,0.1,New,Cash,7104.78
+TXN0215,2025-02-06,Owerri,Online,Household,Laundry Detergent,5,2305.33,0.0,Returning,Card,11526.65
+TXN0216,2025-06-02,Umuahia,Online,Household,Laundry Detergent,8,2265.16,0.05,Returning,Cash,17215.22
+TXN0217,2025-03-21,Enugu,In-store,Food,Cooking Oil 1L,8,3365.04,0.15,Returning,USSD,22882.27
+TXN0218,2025-03-12,Enugu,Online,Food,Rice 5kg,3,9915.21,0.0,Returning,Cash,29745.63
+TXN0219,2025-02-27,Owerri,In-store,Beverages,Fruit Juice,7,833.86,0.05,Returning,USSD,5545.17
+TXN0220,2025-06-19,Owerri,In-store,Beverages,Bottled Water,5,332.73,0.05,New,Cash,1580.47
+TXN0221,2025-03-07,Enugu,In-store,Household,Laundry Detergent,0,2458.35,0.0,Returning,USSD,4916.7
+TXN0222,2025-04-22,Umuahia,In-store,Beverages,Bottled Water,7,330.79,0.15,New,USSD,1968.2
+TXN0223,2025-06-03,Umuahia,Online,Food,Rice 5kg,4,9822.9,0.0,Returning,Transfer,39291.6
+TXN0224,2025-04-29,Owerri,In-store,Beverages,Bottled Water,3,338.83,0.0,Returning,Transfer,1016.49
+TXN0225,2025-05-29,Owerri,In-store,Household,Laundry Detergent,6,2321.96,0.15,Returning,Cash,11842.0
+TXN0226,2025-06-30,Umuahia,In-store,Personal Care,Body Lotion,4,2677.76,0.0,New,Transfer,10711.04
+TXN0227,2025-04-21,Owerri,Phone,Personal Care,Toothpaste,2,1492.44,0.0,Returning,Transfer,2984.88
+TXN0228,2025-01-11,Enugu,Online,Household,Laundry Detergent,4,2442.83,0.1,Returning,Card,8794.19
+TXN0229,2025-02-24,Umuahia,Online,Food,Cooking Oil 1L,2,3210.16,0.15,Returning,USSD,5457.27
+TXN0230,2025-03-18,Umuahia,Online,Household,Dishwashing Liquid,3,1655.36,0.05,Returning,Card,4717.78
+TXN0231,2025-03-12,Owerri,Online,Personal Care,Bath Soap,5,702.68,0.1,Returning,Cash,3162.06
+TXN0232,2025-01-21,Enugu,In-store,Household,Dishwashing Liquid,3,1518.4,0.05,New,Cash,4327.44
+TXN0233,2025-01-31,Enugu,In-store,Food,Cooking Oil 1L,2,3236.95,0.15,New,USSD,5502.82
+TXN0234,2025-02-19,Umuahia,In-store,Food,Pasta Pack,2,1761.17,0.0,Returning,Cash,3522.34
+TXN0235,2025-04-16,Enugu,Online,Beverages,Malt Drink,4,1213.56,0.0,Returning,Transfer,4854.24
+TXN0236,2025-03-07,Owerri,In-store,Household,Laundry Detergent,2,2427.74,0.0,New,Transfer,4855.48
+TXN0237,2025-03-08,Owerri,In-store,Household,Dishwashing Liquid,2,1607.41,0.0,New,USSD,3214.82
+TXN0238,2025-05-19,Umuahia,Online,Food,Pasta Pack,2,1754.96,0.05,Returning,Transfer,3334.42
+TXN0239,2025-05-31,Enugu,Online,Personal Care,Body Lotion,4,2777.06,0.05,Returning,USSD,10552.83
+TXN0240,2025-03-28,Umuahia,In-store,Beverages,Fruit Juice,1,868.36,0.05,Returning,Transfer,824.94
+TXN0241,2025-02-05,Enugu,Online,Personal Care,Body Lotion,8,2705.98,0.0,Returning,Card,21647.84
+TXN0242,2025-02-26,Enugu,In-store,Household,Laundry Detergent,8,2419.9,0.0,Returning,Transfer,19359.2
+TXN0243,2025-02-08,Owerri,In-store,Food,Cooking Oil 1L,8,3261.73,0.05,New,Card,24789.15
+TXN0244,2025-05-31,Enugu,In-store,Household,Dishwashing Liquid,4,1564.81,0.0,Returning,Cash,6259.24
+TXN0245,2025-02-24,Enugu,Online,Household,Laundry Detergent,8,2411.75,0.15,New,USSD,16399.9
+TXN0246,2025-02-17,Enugu,In-store,Food,Cooking Oil 1L,8,3281.73,0.05,Returning,Transfer,24941.15
+TXN0247,2025-06-02,Owerri,In-store,Personal Care,Body Lotion,5,2657.55,1.25,Returning,Transfer,13287.75
+TXN0248,2025-02-07,Enugu,In-store,Household,Dishwashing Liquid,1,1591.43,0.0,Returning,USSD,1591.43
+TXN0249,2025-02-01,Owerri,In-store,Food,Pasta Pack,2,1859.39,0.0,Returning,Card,3718.78
+TXN0250,2025-05-05,Owerri,In-store,Household,Tissue Pack,6,1114.55,0.1,Returning,Transfer,6018.57
+TXN0251,2025-06-25,Owerri,In-store,Beverages,Malt Drink,8,1197.69,0.1,New,Cash,8623.37
+TXN0252,2025-02-22,Owerri,Online,Beverages,Bottled Water,4,352.39,0.0,New,USSD,1409.56
+TXN0253,2025-01-05,Enugu,In-store,Personal Care,Bath Soap,1,701.93,0.0,New,Transfer,701.93
+TXN0254,2025-01-07,Enugu,Online,Household,Tissue Pack,4,1122.23,0.0,New,Card,4488.92
+TXN0255,2025-01-14,Owerri,In-store,Food,Pasta Pack,5,1652.31,0.15,Returning,Card,7022.32
+TXN0256,2025-05-18,Owerri,Phone,Food,Rice 5kg,5,9494.33,0.05,Returning,USSD,45098.07
+TXN0257,2025-06-28,Enugu,Online,Household,Tissue Pack,1,1092.15,1.25,Returning,Card,928.33
+TXN0258,2025-02-13,Enugu,In-store,Food,Cooking Oil 1L,1,3205.99,0.15,Returning,Card,2725.09
+TXN0259,2025-05-21,Enugu,Online,Household,Dishwashing Liquid,8,1671.28,0.15,Returning,USSD,11364.7
+TXN0260,2025-06-23,Enugu,Phone,Beverages,Bottled Water,7,359.21,0.0,New,USSD,2514.47
+TXN0261,2025-02-10,Owerri,In-store,Food,Cooking Oil 1L,6,3333.44,0.0,Returning,Cash,20000.64
+TXN0262,2025-03-11,Umuahia,In-store,Food,Cooking Oil 1L,7,3021.02,0.05,Returning,USSD,20089.78
+TXN0263,2025-06-19,Enugu,In-store,Beverages,Bottled Water,2,354.47,0.05,New,USSD,673.49
+TXN0264,2025-03-31,Umuahia,Online,Personal Care,Bath Soap,5,684.33,0.05,New,Transfer,3250.57
+TXN0265,2025-03-07,Enugu,In-store,Household,Tissue Pack,4,1079.41,0.15,Returning,Cash,3669.99
+TXN0266,2025-02-09,Umuahia,In-store,Personal Care,Body Lotion,8,2840.2,0.0,New,USSD,22721.6
+TXN0267,2025-01-20,Umuahia,Online,Food,Rice 5kg,3,9335.94,0.15,Returning,Cash,23806.65
+TXN0268,2025-04-26,Owerri,Online,Food,Rice 5kg,4,9840.79,0.0,New,USSD,39363.16
+TXN0269,2025-01-31,Enugu,Phone,Household,Tissue Pack,2,1061.01,0.0,New,USSD,2122.02
+TXN0270,2025-01-17,Umuahia,Phone,Beverages,Malt Drink,2,1141.3,0.0,New,Cash,2282.6
+TXN0271,2025-01-16,Enugu,Online,Beverages,Malt Drink,5,1177.77,0.1,Returning,Transfer,5299.96
+TXN0272,2025-05-10,Enugu,In-store,Personal Care,Toothpaste,5,1472.88,0.15,New,Transfer,6259.74
+TXN0273,2025-05-17,Owerri,Online,Food,Pasta Pack,7,1775.52,0.0,New,USSD,12428.64
+TXN0274,2025-01-15,Owerri,In-store,Personal Care,Toothpaste,7,1516.48,0.15,Returning,Transfer,9023.06
+TXN0275,2025-02-15,Owerri,In-store,Personal Care,Body Lotion,1,2744.57,0.0,Returning,Transfer,2744.57
+TXN0276,2025-01-25,Umuahia,Online,Personal Care,Bath Soap,5,671.18,0.15,New,Card,2852.51
+TXN0277,2025-06-30,Owerri,In-store,Household,Tissue Pack,1,1053.16,0.0,Returning,USSD,1053.16
+TXN0278,2025-04-09,Enugu,In-store,Beverages,Fruit Juice,7,852.14,0.0,Returning,Transfer,5964.98
+TXN0279,2025-04-27,Umuahia,Online,Personal Care,Body Lotion,8,2820.65,0.0,New,Transfer,22565.2
+TXN0280,2025-06-16,Umuahia,Phone,Personal Care,Body Lotion,4,2867.4,0.05,Returning,Transfer,10896.12
+TXN0281,2025-04-17,Owerri,In-store,Personal Care,Bath Soap,4,659.37,0.0,Returning,Card,2637.48
+TXN0282,2025-04-14,Owerri,In-store,Personal Care,Body Lotion,1,2785.49,0.0,Returning,USSD,2785.49
+TXN0283,2025-02-22,Enugu,In-store,Beverages,Malt Drink,4,1182.79,0.05,Returning,USSD,4494.6
+TXN0284,not-a-date,Enugu,In-store,Personal Care,Bath Soap,7,652.16,0.0,New,Cash,4565.12
+TXN0285,2025-01-02,Enugu,In-store,Personal Care,Bath Soap,6,716.28,0.05,Returning,Card,4082.8
+TXN0286,2025-02-06,Enugu,In-store,Household,Tissue Pack,8,1124.82,0.0,Returning,USSD,8998.56
+TXN0287,2025-04-16,Enugu,In-store,Beverages,Fruit Juice,4,843.26,0.15,New,Card,2867.08
+TXN0288,2025-04-02,Umuahia,Online,Personal Care,Bath Soap,5,705.38,0.0,New,Transfer,3526.9
+TXN0289,2025-04-07,Enugu,In-store,Food,Rice 5kg,5,9792.25,0.0,New,Cash,48961.25
+TXN0290,2025-01-04,Owerri,Online,Household,Dishwashing Liquid,5,1637.04,0.0,New,Cash,8185.2
+TXN0291,2025-05-26,Owerri,Online,Personal Care,Bath Soap,1,683.05,0.0,New,Card,683.05
+TXN0292,2025-03-22,Umuahia,Online,Personal Care,Bath Soap,4,734.61,0.1,New,USSD,2644.6
+TXN0293,2025-05-04,Owerri,In-store,Personal Care,Bath Soap,0,690.92,0.15,Returning,Cash,2936.41
+TXN0294,2025-06-22,Umuahia,In-store,Personal Care,Bath Soap,5,655.2,0.15,New,Transfer,2784.6
+TXN0295,2025-03-29,Enugu,In-store,Personal Care,Bath Soap,6,734.84,0.0,Returning,Card,4409.04
+TXN0296,2025-05-21,Owerri,In-store,Personal Care,Bath Soap,5,661.75,0.05,Returning,Card,3143.31
+TXN0297,2025-06-06,Owerri,In-store,Personal Care,Toothpaste,6,1486.01,0.0,Returning,Cash,8916.06
+TXN0298,2025-06-17,Umuahia,In-store,Beverages,Malt Drink,7,1244.99,0.05,Returning,USSD,8279.18
+TXN0299,2025-05-10,Enugu,Phone,Personal Care,Body Lotion,5,2814.44,0.0,Returning,Cash,14072.2
+TXN0300,2025-06-03,Enugu,In-store,Personal Care,Body Lotion,1,2916.65,0.0,Returning,Card,2916.65
+TXN0301,2025-05-08,Enugu,Online,Personal Care,Bath Soap,6,673.2,0.1,Returning,Card,3635.28
+TXN0302,2025-06-25,Owerri,In-store,Personal Care,Toothpaste,3,1446.6,0.15,New,Transfer,3688.83
+TXN0303,2025-01-18,Owerri,Online,Personal Care,Toothpaste,5,1567.91,0.15,New,Cash,6663.62
+TXN0304,2025-04-22,Owerri,Online,Household,Dishwashing Liquid,2,1528.62,0.05,Returning,Transfer,2904.38
+TXN0305,2025-06-05,,In-store,Personal Care,Bath Soap,4,681.57,0.0,Returning,USSD,2726.28
+TXN0306,2025-03-02,Enugu,Online,Household,Laundry Detergent,3,2345.07,0.05,Returning,Card,6683.45
+TXN0307,2025-03-05,Enugu,In-store,Household,Dishwashing Liquid,3,1567.18,0.05,New,Transfer,4466.46
+TXN0308,2025-01-09,Umuahia,In-store,Beverages,Malt Drink,6,1210.01,0.0,Returning,Cash,7260.06
+TXN0309,2025-05-05,Umuahia,In-store,Personal Care,Toothpaste,3,1505.5,0.0,Returning,USSD,4516.5
+TXN0310,2025-02-14,Owerri,Online,Beverages,Bottled Water,1,355.99,0.0,New,Transfer,355.99
+TXN0311,2025-04-25,Umuahia,In-store,Household,Tissue Pack,2,1088.84,0.05,Returning,Card,2068.8
+TXN0312,2025-06-20,Enugu,Online,Beverages,Malt Drink,7,1209.73,0.15,New,Card,7197.89
+TXN0313,2025-06-27,Enugu,In-store,Household,Dishwashing Liquid,5,1570.27,1.25,Returning,USSD,7458.78
+TXN0314,2025-03-02,Owerri,In-store,Personal Care,Toothpaste,2,1558.94,0.1,Returning,Cash,2806.09
+TXN0315,2025-02-22,Umuahia,In-store,Personal Care,Bath Soap,1,743.54,0.0,New,Card,743.54
+TXN0316,2025-04-02,Umuahia,Phone,Household,Dishwashing Liquid,3,1563.02,0.1,Returning,Transfer,4220.15
+TXN0317,2025-05-12,Enugu,In-store,Household,Dishwashing Liquid,8,1596.09,0.0,New,Transfer,12768.72
+TXN0318,2025-04-07,Owerri,In-store,Household,Dishwashing Liquid,4,1673.26,0.0,New,Cash,6693.04
+TXN0319,2025-03-25,,Online,Food,Cooking Oil 1L,5,3148.19,0.0,New,Card,15740.95
+TXN0320,2025-05-10,Umuahia,Online,Food,Cooking Oil 1L,3,3114.49,0.0,Returning,Transfer,9343.47
+TXN0321,2025-05-15,Owerri,In-store,Food,Rice 5kg,1,9126.62,0.15,New,USSD,7757.63
+TXN0322,2025-01-24,Enugu,In-store,Beverages,Fruit Juice,6,867.35,0.0,Returning,USSD,5204.1
+TXN0323,2025-04-06,Owerri,In-store,Food,Pasta Pack,6,1908.51,0.15,Returning,USSD,9733.4
+TXN0324,2025-01-03,Umuahia,In-store,Beverages,Bottled Water,5,356.5,0.0,New,Transfer,1782.5
+TXN0325,2025-02-19,Owerri,In-store,Household,Laundry Detergent,3,2404.75,0.0,Returning,USSD,7214.25
+TXN0326,2025-01-17,Owerri,Online,Food,Cooking Oil 1L,3,3243.35,0.0,Returning,Cash,9730.05
+TXN0327,2025-06-18,Owerri,Online,Food,Pasta Pack,1,1770.52,0.05,Returning,Card,1681.99
+TXN0328,2025-03-20,Enugu,In-store,Household,Tissue Pack,8,1103.64,0.0,Returning,USSD,8829.12
+TXN0329,2025-01-07,Owerri,Online,Food,Rice 5kg,8,9585.34,0.15,New,Card,65180.31
+TXN0330,2025-04-20,Umuahia,In-store,Household,Dishwashing Liquid,7,1541.35,0.1,Returning,Cash,9710.5
+TXN0331,2025-06-25,Umuahia,In-store,Household,Laundry Detergent,0,2416.68,0.0,Returning,Cash,14500.08
+TXN0332,2025-03-19,Enugu,In-store,Food,Pasta Pack,8,1834.97,0.15,New,Card,12477.8
+TXN0333,2025-04-21,Umuahia,In-store,Food,Cooking Oil 1L,1,3447.13,0.0,Returning,USSD,3447.13
+TXN0334,2025-05-23,Umuahia,In-store,Food,Pasta Pack,8,1820.42,0.0,Returning,USSD,14563.36
+TXN0335,2025-02-27,Owerri,Phone,Personal Care,Bath Soap,2,730.85,0.1,New,Transfer,1315.53
+TXN0336,2025-01-11,Owerri,In-store,Unknown,Toothpaste,6,1450.51,0.0,Returning,USSD,8703.06
+TXN0337,2025-03-14,Enugu,Online,Food,Rice 5kg,1,9218.46,0.05,New,Transfer,8757.54
+TXN0338,2025-05-10,Umuahia,In-store,Food,Rice 5kg,5,9252.67,0.0,Returning,Cash,46263.35
+TXN0339,2025-05-20,Enugu,In-store,Household,Tissue Pack,3,1124.39,0.15,New,Card,2867.19
+TXN0340,2025-02-26,Enugu,In-store,Household,Tissue Pack,8,1067.24,0.0,New,Transfer,8537.92
+TXN0341,2025-04-21,Owerri,In-store,Personal Care,Body Lotion,7,2847.14,0.0,Returning,Cash,19929.98
+TXN0342,2025-01-18,Enugu,Online,Food,Cooking Oil 1L,6,3087.73,0.0,New,Card,18526.38
+TXN0343,2025-03-26,Owerri,In-store,Household,Laundry Detergent,8,2446.11,0.0,New,Card,19568.88
+TXN0344,2025-02-05,Owerri,In-store,Food,Cooking Oil 1L,4,3179.81,0.0,New,Card,12719.24
+TXN0345,2025-02-22,Umuahia,Phone,Personal Care,Toothpaste,8,1504.77,0.1,Returning,Cash,10834.34
+TXN0346,2025-01-11,Enugu,Phone,Household,Dishwashing Liquid,7,1575.68,0.0,Returning,Card,11029.76
+TXN0347,2025-05-08,Enugu,In-store,Beverages,Malt Drink,4,1200.58,0.05,Returning,USSD,4562.2
+TXN0348,2025-04-21,Umuahia,Online,Household,Tissue Pack,6,1103.31,0.15,New,USSD,5626.88
+TXN0349,2025-05-16,Umuahia,In-store,Beverages,Bottled Water,6,376.78,0.0,New,USSD,2260.68
+TXN0350,2025-02-06,Umuahia,Online,Food,Pasta Pack,6,1734.23,0.0,New,USSD,10405.38
+TXN0351,2025-04-17,Umuahia,In-store,Food,Rice 5kg,2,9232.01,0.15,New,Card,15694.42
+TXN0352,2025-01-08,Enugu,Phone,Beverages,Malt Drink,6,1197.7,0.05,Returning,Card,6826.89
+TXN0353,2025-01-17,Owerri,In-store,Beverages,Bottled Water,2,362.66,0.0,Returning,Transfer,725.32
+TXN0354,2025-06-30,Umuahia,In-store,Personal Care,Toothpaste,8,1458.8,0.05,New,Transfer,11086.88
+TXN0355,2025-05-30,Umuahia,Phone,Beverages,Malt Drink,3,1191.0,0.0,New,USSD,3573.0
+TXN0356,2025-01-15,Umuahia,In-store,Beverages,Malt Drink,4,1205.33,0.1,New,USSD,4339.19
+TXN0357,2025-01-29,Umuahia,Online,Beverages,Bottled Water,4,365.13,0.0,New,Card,1460.52
+TXN0358,2025-06-07,Umuahia,In-store,Food,Rice 5kg,6,10257.25,0.0,New,Card,61543.5
+TXN0359,2025-01-02,Enugu,In-store,Personal Care,Bath Soap,5,689.55,0.1,Returning,Card,3102.98
+TXN0360,2025-01-05,Umuahia,In-store,Household,Laundry Detergent,1,2358.82,0.0,Returning,USSD,2358.82
+TXN0361,2025-01-06,Umuahia,Phone,Household,Tissue Pack,3,1174.51,0.1,New,Card,3171.18
+TXN0362,2025-03-28,Owerri,Online,Household,Dishwashing Liquid,1,1603.13,0.0,New,Card,1603.13
+TXN0363,2025-02-17,Umuahia,In-store,Household,Tissue Pack,0,1089.59,0.0,New,USSD,1089.59
+TXN0364,2025-01-28,Owerri,In-store,Food,Pasta Pack,3,1660.17,0.0,Returning,Card,4980.51
+TXN0365,2025-04-14,Owerri,In-store,Household,Dishwashing Liquid,1,1614.6,0.0,Returning,Cash,1614.6
+TXN0366,2025-05-16,Enugu,Online,Household,Laundry Detergent,1,2470.89,0.0,New,Card,2470.89
+TXN0367,2025-06-25,Owerri,In-store,Personal Care,Bath Soap,3,676.24,0.05,New,Transfer,1927.28
+TXN0368,2025-05-24,Umuahia,Online,Personal Care,Toothpaste,5,1498.04,0.0,New,USSD,7490.2
+TXN0369,2025-04-07,Enugu,Online,Personal Care,Toothpaste,6,1563.49,0.0,Returning,Transfer,9380.94
+TXN0370,2025-03-30,Umuahia,In-store,Food,Rice 5kg,5,9992.13,0.15,New,Cash,42466.55
+TXN0371,2025-05-16,Enugu,In-store,Household,Dishwashing Liquid,7,1586.65,0.0,Returning,USSD,11106.55
+TXN0372,2025-05-06,Owerri,Online,Personal Care,Bath Soap,1,701.04,0.0,Returning,USSD,701.04
+TXN0373,2025-02-04,Enugu,In-store,Household,Tissue Pack,4,1126.34,0.0,Returning,Transfer,4505.36
+TXN0374,2025-06-30,Owerri,In-store,Food,Pasta Pack,7,1844.48,0.0,Returning,Cash,12911.36
+TXN0375,2025-06-03,Umuahia,In-store,Household,Tissue Pack,1,1092.94,0.0,Returning,Card,1092.94
+TXN0376,2025-05-24,Enugu,In-store,Personal Care,Bath Soap,6,678.78,0.0,Returning,Cash,4072.68
+TXN0377,2025-03-14,Umuahia,In-store,Household,Dishwashing Liquid,0,1549.54,0.1,Returning,USSD,6972.93
+TXN0378,2025-04-18,Enugu,Online,Household,Tissue Pack,5,1075.66,0.15,Returning,Transfer,4571.56
+TXN0379,2025-05-22,Owerri,In-store,Food,Cooking Oil 1L,3,3151.2,0.0,New,USSD,9453.6
+TXN0380,2025-02-12,Owerri,Online,Household,Tissue Pack,5,1041.4,0.15,Returning,Transfer,4425.95
+TXN0381,2025-02-03,Umuahia,In-store,Household,Dishwashing Liquid,7,1544.95,0.1,Returning,USSD,9733.18
+TXN0382,2025-04-10,Enugu,In-store,Household,Tissue Pack,5,1128.48,0.15,New,USSD,4796.04
+TXN0383,2025-05-10,Owerri,In-store,Personal Care,Body Lotion,7,2880.27,0.15,Returning,Card,17137.61
+TXN0384,2025-04-27,Enugu,In-store,Household,Laundry Detergent,5,2483.66,1.25,New,Transfer,11176.47
+TXN0385,2025-01-04,Owerri,In-store,Personal Care,Bath Soap,3,696.21,0.15,New,Transfer,1775.34
+TXN0386,2025-03-08,Owerri,In-store,Beverages,Bottled Water,5,350.2,0.1,Returning,USSD,1575.9
+TXN0387,2025-04-08,Umuahia,Online,Beverages,Fruit Juice,8,851.09,0.1,Returning,Card,6127.85
+TXN0388,2025-04-16,Owerri,In-store,Beverages,Malt Drink,8,1209.13,0.15,Returning,Transfer,8222.08
+TXN0389,2025-05-31,Owerri,In-store,Food,Cooking Oil 1L,1,3354.31,0.0,New,Cash,3354.31
+TXN0390,2025-02-27,Umuahia,In-store,Household,Tissue Pack,2,1070.66,0.05,Returning,Card,2034.25
+TXN0391,2025-06-29,Owerri,In-store,Household,Dishwashing Liquid,3,1668.99,0.0,Returning,USSD,5006.97
+TXN0392,2025-05-03,Owerri,In-store,Beverages,Fruit Juice,5,895.27,0.05,Returning,Card,4252.53
+TXN0393,2025-01-15,Enugu,In-store,Food,Rice 5kg,6,9571.89,0.0,Returning,Card,57431.34
+TXN0394,not-a-date,Owerri,Online,Household,Tissue Pack,7,1034.11,0.0,New,Card,7238.77
+TXN0395,2025-03-06,,In-store,Beverages,Fruit Juice,4,796.44,0.0,New,Card,3185.76
+TXN0396,2025-01-31,Owerri,Online,Food,Pasta Pack,3,1872.34,0.0,Returning,Transfer,5617.02
+TXN0397,2025-05-13,Enugu,In-store,Household,Tissue Pack,7,1066.51,0.0,Returning,USSD,7465.57
+TXN0398,2025-03-16,Umuahia,Online,Household,Tissue Pack,8,1087.66,0.0,New,Transfer,8701.28
+TXN0399,2025-05-23,Umuahia,In-store,Beverages,Malt Drink,4,1127.13,0.05,Returning,USSD,4283.09
+TXN0400,2025-05-20,Owerri,In-store,Household,Tissue Pack,4,1085.37,0.0,Returning,Transfer,4341.48
+TXN0401,2025-06-14,Enugu,In-store,Personal Care,Body Lotion,8,2804.51,0.15,Returning,USSD,19070.67
+TXN0402,2025-04-12,Owerri,In-store,Personal Care,Bath Soap,4,655.66,0.1,New,Transfer,2360.38
+TXN0403,2025-05-07,Umuahia,In-store,Personal Care,Toothpaste,7,1496.16,0.15,Returning,Card,8902.15
+TXN0404,2025-02-05,Enugu,In-store,Beverages,Malt Drink,7,1240.66,0.0,Returning,USSD,8684.62
+TXN0405,2025-06-16,Enugu,Online,Food,Rice 5kg,7,9968.88,0.15,Returning,Cash,59314.84
+TXN0406,2025-05-28,Owerri,Phone,Household,Laundry Detergent,4,2264.91,0.0,Returning,Transfer,9059.64
+TXN0407,2025-02-27,Enugu,In-store,Food,Cooking Oil 1L,5,3139.1,0.0,Returning,Card,15695.5
+TXN0408,2025-05-26,Umuahia,In-store,Beverages,Malt Drink,4,1191.75,0.05,Returning,Cash,4528.65
+TXN0409,2025-04-01,Umuahia,In-store,Food,Cooking Oil 1L,5,3156.07,0.0,Returning,Cash,15780.35
+TXN0410,2025-05-15,Umuahia,Online,Food,Pasta Pack,7,1756.87,0.1,New,USSD,11068.28
+TXN0411,2025-03-07,,Online,Beverages,Bottled Water,6,366.58,0.0,New,Transfer,2199.48
+TXN0412,2025-03-11,Owerri,Online,Personal Care,Bath Soap,8,700.13,0.0,New,USSD,5601.04
+TXN0413,2025-06-19,Enugu,Online,Household,Dishwashing Liquid,5,1588.02,0.0,Returning,Cash,7940.1
+TXN0414,2025-05-09,Umuahia,In-store,Food,Pasta Pack,7,1891.16,0.05,New,USSD,12576.21
+TXN0415,2025-02-24,Owerri,In-store,Personal Care,Toothpaste,7,1444.49,0.15,Returning,USSD,8594.72
+TXN0416,2025-06-29,Umuahia,In-store,Beverages,Malt Drink,5,1211.26,0.05,Returning,Card,5753.48
+TXN0417,2025-02-16,Enugu,Online,Food,Cooking Oil 1L,6,3161.09,0.0,New,Cash,18966.54
+TXN0418,2025-01-01,Owerri,In-store,Food,Cooking Oil 1L,8,3126.56,0.15,New,Card,21260.61
+TXN0419,2025-02-16,Enugu,In-store,Personal Care,Toothpaste,7,1519.19,0.0,New,Transfer,10634.33
+TXN0420,2025-05-19,Umuahia,In-store,Household,Tissue Pack,2,1138.33,0.0,New,USSD,2276.66
+TXN0013,2025-02-28,Owerri,In-store,Household,Tissue Pack,4,1117.59,0.0,New,USSD,4470.36
+TXN0058,2025-06-19,Enugu,Online,Beverages,Fruit Juice,2,818.51,0.0,Returning,Transfer,1637.02
+TXN0102,2025-05-27,Umuahia,In-store,Food,Cooking Oil 1L,6,3429.9,0.0,New,Transfer,20579.4
